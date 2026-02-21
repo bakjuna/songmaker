@@ -1,0 +1,14 @@
+[tools]
+python = "3.12"
+
+[tasks.api]
+description = "ACE-Step API 서버 시작"
+run = "uv run acestep-api"
+
+[tasks.generate]
+description = "음악 생성"
+run = "uv run python generate.py"
+
+[tasks.ui]
+description = "Gradio UI 시작"
+run = "uv run acestep"
